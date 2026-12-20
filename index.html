@@ -12,35 +12,49 @@
     <main class="container">
 
         
-        <header class="page-header">
-            <div>
-                <h1>Income Expense Tracker</h1>
-                <p>Track your income and expenses easily.</p>
-            </div>
-            <button id="theme-toggle">Dark Mode</button>
-        </header>
+     <header class="page-header">
+    <div class="header-brand">
+        <div class="header-logo">₹</div>
+
+        <div class="header-content">
+            <h1>Income & Expense Tracker</h1>
+            <p>Track your money, manage your expenses.</p>
+        </div>
+    </div>
+
+    <button id="theme-toggle">Dark Mode</button>
+</header>
 
         
         <section class="summary">
-            <article class="summary-item">
-                <h2>Total Income</h2>
-                <p id="total-income">₹0.00</p>
-            </article>
+    <div class="summary-item income-card">
+        <div class="summary-heading">
+            <div class="summary-icon income-icon">↗</div>
+            <h2>Total Income</h2>
+        </div>
+        <p id="total-income">₹0.00</p>
+    </div>
 
-            <article class="summary-item">
-                <h2>Total Expenses</h2>
-                <p id="total-expenses">₹0.00</p>
-            </article>
+    <div class="summary-item expense-card">
+        <div class="summary-heading">
+            <div class="summary-icon expense-icon">↘</div>
+            <h2>Total Expenses</h2>
+        </div>
+        <p id="total-expenses">₹0.00</p>
+    </div>
 
-            <article class="summary-item">
-                <h2>Balance</h2>
-                <p id="balance">₹0.00</p>
-            </article>
-        </section>
+    <div class="summary-item balance-card">
+        <div class="summary-heading">
+            <div class="summary-icon balance-icon">₹</div>
+            <h2>Balance</h2>
+        </div>
+        <p id="balance">₹0.00</p>
+    </div>
+</section>
 
         
         <section class="add-transaction">
-            <h2>Add Transaction</h2>
+            <h2 >Add Transaction</h2>
 
             <form id="transaction-form">
 
@@ -107,19 +121,25 @@
         </section>
 
       
-        <section class="transactions">
-            <h2>Transaction History</h2>
+        <div class="dashboard-bottom">
 
-            <div id="transaction-list">
-                <p>No transactions yet. Add your first transaction!</p>
-            </div>
-        </section>
-        <section class="category-summary">
-    <h2>Category-wise Expenses</h2>
-    <div id="category-list">
-        <p>No expense data available.</p>
-    </div>
-</section>
+    <section class="transactions">
+        <h2>Transaction History</h2>
+
+        <div id="transaction-list">
+            <p>No transactions yet. Add your first transaction!</p>
+        </div>
+    </section>
+
+    <section class="category-summary">
+        <h2>Category-wise Expenses</h2>
+
+        <div id="category-list">
+            <p>No expense data available.</p>
+        </div>
+    </section>
+
+</div>
 
     </main>
 
